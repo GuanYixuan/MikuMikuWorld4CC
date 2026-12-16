@@ -45,7 +45,7 @@ If you want to contribute a translation, please see [the guide](./TRANSLATION.md
 
 ## Download:
 
-The latest version can be downloaded [here](https://github.com/sevenc-nanashi/MikuMikuWorld/releases/latest/download/MikuMikuWorld.zip).
+The latest version can be downloaded [here](https://github.com/blasieuwu/blasies-mmw4cc-archive/releases/download/archive/MikuMikuWorld.zip).
 
 ## Screenshot:
 
